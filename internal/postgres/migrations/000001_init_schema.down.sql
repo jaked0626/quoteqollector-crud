@@ -1,0 +1,12 @@
+DROP TABLE IF EXISTS author_works;
+DROP TABLE IF EXISTS quote_authors;
+DROP TABLE IF EXISTS quote_writings;
+DROP TABLE IF EXISTS user_writings;
+DROP TABLE IF EXISTS user_quotes;
+DROP TABLE IF EXISTS quotes;
+DROP TABLE IF EXISTS writings;
+DROP TABLE IF EXISTS works;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS authors;
+DROP TABLE IF EXISTS writings;
+

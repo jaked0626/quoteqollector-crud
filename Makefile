@@ -1,8 +1,10 @@
 include .env
 
+CONTAINER_NAME := quoteqollector_rdb
+
 .PHONY: postgres_container
 postgres_container:
-	- docker run -d --name quotebox_db -p ${POSTGRES_PORT}:${POSTGRES_PORT} -e POSTGRES_USER=${POSTGRES_USER} -e POSTGRES_PASSWORD=${POSTGRES_PASSWORD} postgres:14-alpine
+	- docker run -d --name ${CONTAINER_NAME} -p ${POSTGRES_PORT}:${POSTGRES_PORT} -e POSTGRES_USER=${POSTGRES_USER} -e POSTGRES_PASSWORD=${POSTGRES_PASSWORD} postgres:14-alpine
 
 .PHONY: postgres_createdb
 postgres_createdb:
@@ -22,11 +24,11 @@ postgres_migratedown:
 
 .PHONY: postgres_stop
 postgres_stop:
-	- docker stop quotebox_db
+	- docker stop ${CONTAINER_NAME}
 
 .PHONY: postgres_clean
 postgres_clean:
-	- docker stop quotebox_db && docker rm -v quotebox_db
+	- docker stop ${CONTAINER_NAME} && docker rm -v ${CONTAINER_NAME}
 
 .PHONY: postgres_genqueries
 postgres_genqueries:

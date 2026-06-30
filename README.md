@@ -1,0 +1,11 @@
+- Todo (DDD): 
+  - Start small with the following domain: 
+    - quote 
+    - user 
+    - service = quote retrieval by user id  
+  - Repository layer should abstract database retrieval operations  
+  - Service layer should combine multiple repositories 
+  - the combination can be achieved via chaining, as laid out in https://programmingpercy.tech/blog/how-to-domain-driven-design-ddd-golang/
+  - Domain should just be quote, user. In the future, when adding writings, maybe the quote will have a list of associated writings, and the domain will reflect this.  
+  - repository returns domain models. Domain models can be one to one with openapi generated models or they may be converted to openapi generated models.  
+

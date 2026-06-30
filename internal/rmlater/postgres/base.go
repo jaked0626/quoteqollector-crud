@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/jaked0626/quotebox/internal/postgres"
+	"github.com/jaked0626/quoteqollector-crud/internal/postgres"
 )
 
 // base repository for postgres repositories. Defines how to handle transactions.
